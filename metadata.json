@@ -1,0 +1,6 @@
+{
+  "name": "Donna Luíza Restaurante e Pizzaria",
+  "description": "Landing Page oficial do Donna Luíza Restaurante e Pizzaria no Lindóia Shopping, Porto Alegre - RS. Buffet de Almoço e Rodízio de Pizzas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
