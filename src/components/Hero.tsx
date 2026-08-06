@@ -14,7 +14,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenReservation, onOpenCardapio })
       {/* Background Image with Dark Gradient Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src={RESTAURANT_IMAGES.pizzaCatupiry}
+          src={RESTAURANT_IMAGES.ambiente}
           alt="Rodízio de Pizzas Donna Luíza"
           className="w-full h-full object-cover object-center transform scale-105 filter brightness-75"
           loading="eager"
