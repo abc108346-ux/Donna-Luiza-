@@ -1,11 +1,11 @@
-import logoImg from '../assets/images/user_img1.jpg';
-import ambienteImg from '../assets/images/user_img2.webp';
-import buffetImg from '../assets/images/user_img3.webp';
-import pizzaCatupiryImg from '../assets/images/user_img4.jpg';
-import pizzaPortuguesaImg from '../assets/images/user_img5.jpg';
-import pizzaPestoImg from '../assets/images/user_img6.jpg';
-import sobremesaImg from '../assets/images/user_img7.jpg';
-import pizzaSaladaImg from '../assets/images/user_img8.webp';
+const logoImg = 'https://i.postimg.cc/ry7B6fwz/images-(22).jpg';
+const ambienteImg = 'https://i.postimg.cc/MZgCk9pn/unnamed-(32).webp';
+const buffetImg = 'https://i.postimg.cc/NGZ3hdj9/unnamed-(34).webp';
+const pizzaCatupiryImg = 'https://i.postimg.cc/0Nt4Vf41/Save-Clip-App-670918888-18575762368024547-5504441871545006792-n.jpg';
+const pizzaPortuguesaImg = 'https://i.postimg.cc/fbHP8KPh/Save-Clip-App-671844152-18575762422024547-830584837325622483-n.jpg';
+const pizzaPestoImg = 'https://i.postimg.cc/N0Nnd4zn/Save-Clip-App-688663948-18575762317024547-6543779968842202614-n.jpg';
+const sobremesaImg = 'https://i.postimg.cc/R0PYgRDk/Save-Clip-App-696621343-18575762338024547-2724351213962019930-n.jpg';
+const pizzaSaladaImg = 'https://i.postimg.cc/rphHfJP3/unnamed-(33).webp';
 
 import { MenuItem, Review, GalleryItem } from '../types';
 
